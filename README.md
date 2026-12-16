@@ -12,10 +12,27 @@ The analysis builds a 16-member factorial ensemble (observation filter S × hyps
 |---|---|
 | `03_kod/` | Analysis scripts, run in numerical order by `CALISTIR.py`; figure style module `sekil_kalite.py`; HALF filter code in `_dis/` (MIT license, see `_dis/HALF_LICENSE`) |
 | `04_sonuc/` | All derived tables (CSV/JSON); `sayilar.json` holds every number quoted in the paper; `Tablo1–3.csv` are the paper tables |
-| `05_sekiller/` | Figures 1–8 (PDF, PNG, TIFF) |
+| `05_sekiller/` | Figures (PDF, PNG, TIFF); see the mapping below |
 | `veri_dis/` | External inputs that are not re-downloaded: ICESat-2 ATL13 ↔ SWOT matchups within PLD v203 polygons (`atl13_swot_matchups_pld203.json`) and daily USGS lake levels (`usgs/`) |
 
 Script and column names, and code comments, are in Turkish (e.g. *hazne* = reservoir, *süzgeç* = filter, *topluluk* = ensemble, *yıllık* = annual, *sonuç* = result, *şekil* = figure).
+
+## Figure files
+
+The scripts write figures under fixed file names; their numbers in the paper are:
+
+| File | Paper | Script |
+|---|---|---|
+| `Fig1` | Figure 1 | `11_sekil1_alan.py` |
+| `Fig3` | Figure 2 | `12_sekil3_dis_bolge.py` |
+| `Fig4` | Figure 3 | `16_sekil4_bagimsiz.py` |
+| `Fig5` | Figure 4 | `14_sekil5_seriler.py` |
+| `Fig6` | Figure 5 | `13_sekil6_pay.py` |
+| `Fig7` | Figure 6 | `15_sekil7_ulke.py` |
+| `Fig8` | Figure 7 | `17_sekil8_cokevren.py` |
+| `Fig2` | Figure S1 (Supporting Information) | `18_sekil2_akis.py` |
+
+Paper Table 1 is `04_sonuc/Tablo2.csv`, Table 2 is `04_sonuc/Tablo3.csv`, and Supporting Information Table S2 is `04_sonuc/Tablo1.csv`.
 
 ## Reproducing the results
 

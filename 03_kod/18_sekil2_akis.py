@@ -66,14 +66,14 @@ def main():
     t_16 = kutu(ax, 53, 27, 15, 14, "4 × 2 × 2 =\n16 members\n\nmonthly ΔS per\nreservoir", "topluluk", fs=6,
                 kalin=True)
 
-    c6 = kutu(ax, 75, 47, 22, 8, "Variance shares S / H / V\n(factorial ANOVA) — Fig. 6", "cikti")
-    c5 = kutu(ax, 75, 36, 22, 8, "Reservoir ΔS series,\nP5–P95 band — Fig. 5", "cikti")
-    c7 = kutu(ax, 75, 25, 22, 8, "Country / basin annual ΔS\nand H3 (2025 − 2024) — Fig. 7", "cikti")
+    c6 = kutu(ax, 75, 47, 22, 8, "Variance shares S / H / V\n(factorial ANOVA) — Fig. 5", "cikti")
+    c5 = kutu(ax, 75, 36, 22, 8, "Reservoir ΔS series,\nP5–P95 band — Fig. 4", "cikti")
+    c7 = kutu(ax, 75, 25, 22, 8, "Country / basin annual ΔS\nand H3 (2025 − 2024) — Fig. 6", "cikti")
     c8 = kutu(ax, 75, 14, 22, 8, f"Multiverse: {s['sekil8_sartname_sayisi']} specifications\n"
-              "× 16 members — Fig. 8", "cikti")
+              "× 16 members — Fig. 7", "cikti")
 
-    d3 = kutu(ax, 25, 0.5, 23, 8, "Out-of-region test of S\n(gauge ↔ SWOT) — Fig. 3", "dogrulama", kesikli=True)
-    d4 = kutu(ax, 53, 0.5, 22, 8, f"Independent check of S\n({s['sekil4_atl13_eslesme']} ATL13 matches) — Fig. 4",
+    d3 = kutu(ax, 25, 0.5, 23, 8, "Out-of-region test of S\n(gauge ↔ SWOT) — Fig. 2", "dogrulama", kesikli=True)
+    d4 = kutu(ax, 53, 0.5, 22, 8, f"Independent check of S\n({s['sekil4_atl13_eslesme']} ATL13 matches) — Fig. 3",
               "dogrulama", kesikli=True)
 
     ok(ax, g_swot, b_s)
