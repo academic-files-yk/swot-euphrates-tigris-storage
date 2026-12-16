@@ -1,0 +1,14 @@
+numpy>=2.0
+pandas>=2.2
+scipy>=1.13
+statsmodels>=0.14
+matplotlib>=3.9
+geopandas>=1.0
+shapely>=2.0
+pyogrio>=0.9
+pyproj>=3.6
+cmcrameri>=1.8
+joblib>=1.4
+requests>=2.31
+# optional, only for steps 05 and the Fig. 1 boundary download:
+earthengine-api>=1.0

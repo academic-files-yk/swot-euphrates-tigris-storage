@@ -1,0 +1,1122 @@
+{
+ "10055000": {
+  "istasyon": "BEAR LAKE AT STATE PARK MARINA NR GARDEN CITY, UT",
+  "lake_id": "7730016802",
+  "pld_ad": "BEAR LAKE",
+  "pld_alan_km2": 264.3,
+  "p_res_id": "-99999999",
+  "uzaklik_der": 0.074,
+  "swot_kayit": 113,
+  "usgs_gun": 1249,
+  "q0": {
+   "n": 69,
+   "bias_m": 1.159,
+   "ubrmse_m": 0.04,
+   "R": 0.9981,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.04,
+   "mad_m": 0.03
+  },
+  "q0q1": {
+   "n": 84,
+   "bias_m": 1.215,
+   "ubrmse_m": 0.252,
+   "R": 0.9362,
+   "aykiri": 5,
+   "ubrmse_aykirisiz_m": 0.043,
+   "mad_m": 0.035
+  }
+ },
+ "10387150": {
+  "istasyon": "LAKE ABERT NEAR VALLEY FALLS, OR",
+  "lake_id": "7730010462",
+  "pld_ad": "LAKE ABERT",
+  "pld_alan_km2": 148.1,
+  "p_res_id": "-99999999",
+  "uzaklik_der": 0.052,
+  "swot_kayit": 167,
+  "usgs_gun": 992,
+  "q0": {
+   "n": 64,
+   "bias_m": -0.667,
+   "ubrmse_m": 0.18,
+   "R": 0.8774,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.18,
+   "mad_m": 0.216
+  },
+  "q0q1": {
+   "n": 122,
+   "bias_m": -0.508,
+   "ubrmse_m": 1.026,
+   "R": 0.2288,
+   "aykiri": 5,
+   "ubrmse_aykirisiz_m": 0.251,
+   "mad_m": 0.222
+  }
+ },
+ "08064550": {
+  "istasyon": "Richland-Chambers Res nr Kerens, TX",
+  "lake_id": "7510103423",
+  "pld_ad": "RICHLAND-CHAMBERS RESERVOIR",
+  "pld_alan_km2": 133.2,
+  "p_res_id": "1238",
+  "uzaklik_der": 0.06,
+  "swot_kayit": 113,
+  "usgs_gun": 1248,
+  "q0": {
+   "n": 96,
+   "bias_m": -0.233,
+   "ubrmse_m": 0.059,
+   "R": 0.9849,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.059,
+   "mad_m": 0.054
+  },
+  "q0q1": {
+   "n": 104,
+   "bias_m": -0.236,
+   "ubrmse_m": 0.06,
+   "R": 0.9856,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.06,
+   "mad_m": 0.056
+  }
+ },
+ "08017400": {
+  "istasyon": "Lk Tawakoni nr Wills Point, TX",
+  "lake_id": "7510103363",
+  "pld_ad": "LAKE TAWAONI;LAKE TAWAKONI",
+  "pld_alan_km2": 123.1,
+  "p_res_id": "1181",
+  "uzaklik_der": 0.095,
+  "swot_kayit": 116,
+  "usgs_gun": 1247,
+  "q0": {
+   "n": 82,
+   "bias_m": -0.382,
+   "ubrmse_m": 0.067,
+   "R": 0.9845,
+   "aykiri": 1,
+   "ubrmse_aykirisiz_m": 0.06,
+   "mad_m": 0.052
+  },
+  "q0q1": {
+   "n": 88,
+   "bias_m": -0.385,
+   "ubrmse_m": 0.071,
+   "R": 0.9846,
+   "aykiri": 1,
+   "ubrmse_aykirisiz_m": 0.065,
+   "mad_m": 0.052
+  }
+ },
+ "10288500": {
+  "istasyon": "WALKER LAKE NR HAWTHORNE, NV",
+  "lake_id": "7730002562",
+  "pld_ad": "WALKER LAKE",
+  "pld_alan_km2": 114.1,
+  "p_res_id": "-99999999",
+  "uzaklik_der": 0.057,
+  "swot_kayit": 111,
+  "usgs_gun": 1249,
+  "q0": {
+   "n": 40,
+   "bias_m": 0.545,
+   "ubrmse_m": 1.433,
+   "R": 0.5927,
+   "aykiri": 1,
+   "ubrmse_aykirisiz_m": 0.074,
+   "mad_m": 0.051
+  },
+  "q0q1": {
+   "n": 72,
+   "bias_m": 1.348,
+   "ubrmse_m": 3.051,
+   "R": 0.133,
+   "aykiri": 15,
+   "ubrmse_aykirisiz_m": 0.071,
+   "mad_m": 0.071
+  }
+ },
+ "08063010": {
+  "istasyon": "Cedar Ck Res nr Trinidad, TX",
+  "lake_id": "7510103403",
+  "pld_ad": "CEDAR CREEK RESERVOIR",
+  "pld_alan_km2": 104.4,
+  "p_res_id": "1230",
+  "uzaklik_der": 0.046,
+  "swot_kayit": 169,
+  "usgs_gun": 1243,
+  "q0": {
+   "n": 122,
+   "bias_m": -0.323,
+   "ubrmse_m": 0.064,
+   "R": 0.9943,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.064,
+   "mad_m": 0.055
+  },
+  "q0q1": {
+   "n": 146,
+   "bias_m": -0.322,
+   "ubrmse_m": 0.067,
+   "R": 0.9935,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.067,
+   "mad_m": 0.058
+  }
+ },
+ "13010500": {
+  "istasyon": "Jackson Lake near Moran, WY",
+  "lake_id": "7820017443",
+  "pld_ad": "JACKSON LAKE",
+  "pld_alan_km2": 102.2,
+  "p_res_id": "384",
+  "uzaklik_der": 0.093,
+  "swot_kayit": 112,
+  "usgs_gun": 236,
+  "q0": {
+   "n": 6,
+   "bias_m": 1.364,
+   "ubrmse_m": 0.261,
+   "R": 0.9998,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.261,
+   "mad_m": 0.383
+  },
+  "q0q1": {
+   "n": 7,
+   "bias_m": 1.343,
+   "ubrmse_m": 0.247,
+   "R": 0.9998,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.247,
+   "mad_m": 0.21
+  }
+ },
+ "07344200": {
+  "istasyon": "Wright Patman Lk nr Texarkana, TX",
+  "lake_id": "7420016953",
+  "pld_ad": "TEXARKANA LAKE;WRIGHT PUTMAN LAKE;WRIGHT PATMAN LAKE",
+  "pld_alan_km2": 100.2,
+  "p_res_id": "1153",
+  "uzaklik_der": 0.091,
+  "swot_kayit": 167,
+  "usgs_gun": 1241,
+  "q0": {
+   "n": 94,
+   "bias_m": -0.41,
+   "ubrmse_m": 0.078,
+   "R": 0.9959,
+   "aykiri": 1,
+   "ubrmse_aykirisiz_m": 0.068,
+   "mad_m": 0.061
+  },
+  "q0q1": {
+   "n": 153,
+   "bias_m": -0.409,
+   "ubrmse_m": 0.127,
+   "R": 0.987,
+   "aykiri": 5,
+   "ubrmse_aykirisiz_m": 0.074,
+   "mad_m": 0.061
+  }
+ },
+ "08051100": {
+  "istasyon": "Ray Roberts Lk nr Pilot Point, TX",
+  "lake_id": "7510072043",
+  "pld_ad": "RAY ROBERTS LAKE",
+  "pld_alan_km2": 91.7,
+  "p_res_id": "1151",
+  "uzaklik_der": 0.061,
+  "swot_kayit": 219,
+  "usgs_gun": 1248,
+  "q0": {
+   "n": 174,
+   "bias_m": -0.516,
+   "ubrmse_m": 0.086,
+   "R": 0.9842,
+   "aykiri": 1,
+   "ubrmse_aykirisiz_m": 0.082,
+   "mad_m": 0.071
+  },
+  "q0q1": {
+   "n": 215,
+   "bias_m": -0.508,
+   "ubrmse_m": 0.108,
+   "R": 0.9774,
+   "aykiri": 2,
+   "ubrmse_aykirisiz_m": 0.084,
+   "mad_m": 0.071
+  }
+ },
+ "08018800": {
+  "istasyon": "Lake Fk Res nr Quitman, TX",
+  "lake_id": "7510140043",
+  "pld_ad": "LAKE FORK RESERVOIR",
+  "pld_alan_km2": 89.7,
+  "p_res_id": "1182",
+  "uzaklik_der": 0.091,
+  "swot_kayit": 170,
+  "usgs_gun": 1247,
+  "q0": {
+   "n": 125,
+   "bias_m": -0.502,
+   "ubrmse_m": 0.068,
+   "R": 0.9893,
+   "aykiri": 1,
+   "ubrmse_aykirisiz_m": 0.064,
+   "mad_m": 0.053
+  },
+  "q0q1": {
+   "n": 161,
+   "bias_m": -0.5,
+   "ubrmse_m": 0.066,
+   "R": 0.9897,
+   "aykiri": 1,
+   "ubrmse_aykirisiz_m": 0.062,
+   "mad_m": 0.051
+  }
+ },
+ "08031400": {
+  "istasyon": "Lk Palestine nr Frankston, TX",
+  "lake_id": "7510154253",
+  "pld_ad": "PALESTINE LAKE;PALESTINE;LAKE PALESTINE",
+  "pld_alan_km2": 84.6,
+  "p_res_id": "1231",
+  "uzaklik_der": 0.133,
+  "swot_kayit": 113,
+  "usgs_gun": 1249,
+  "q0": {
+   "n": 71,
+   "bias_m": -0.427,
+   "ubrmse_m": 0.071,
+   "R": 0.9797,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.071,
+   "mad_m": 0.059
+  },
+  "q0q1": {
+   "n": 94,
+   "bias_m": -0.406,
+   "ubrmse_m": 0.109,
+   "R": 0.9543,
+   "aykiri": 1,
+   "ubrmse_aykirisiz_m": 0.088,
+   "mad_m": 0.066
+  }
+ },
+ "08067600": {
+  "istasyon": "Lk Conroe nr Conroe, TX",
+  "lake_id": "7510124273",
+  "pld_ad": "LAKE CONROE;CONROE LAKE",
+  "pld_alan_km2": 73.6,
+  "p_res_id": "1295",
+  "uzaklik_der": 0.078,
+  "swot_kayit": 65,
+  "usgs_gun": 1249,
+  "q0": {
+   "n": 31,
+   "bias_m": -0.51,
+   "ubrmse_m": 0.029,
+   "R": 0.988,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.029,
+   "mad_m": 0.029
+  },
+  "q0q1": {
+   "n": 36,
+   "bias_m": -0.494,
+   "ubrmse_m": 0.067,
+   "R": 0.9746,
+   "aykiri": 2,
+   "ubrmse_aykirisiz_m": 0.03,
+   "mad_m": 0.031
+  }
+ },
+ "08052800": {
+  "istasyon": "Lewisville Lk nr Lewisville, TX",
+  "lake_id": "7510072543",
+  "pld_ad": "LEWISVILLE LAKE",
+  "pld_alan_km2": 71.6,
+  "p_res_id": "1164",
+  "uzaklik_der": 0.052,
+  "swot_kayit": 163,
+  "usgs_gun": 1190,
+  "q0": {
+   "n": 133,
+   "bias_m": -0.494,
+   "ubrmse_m": 0.083,
+   "R": 0.9922,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.083,
+   "mad_m": 0.07
+  },
+  "q0q1": {
+   "n": 155,
+   "bias_m": -0.488,
+   "ubrmse_m": 0.084,
+   "R": 0.9932,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.084,
+   "mad_m": 0.07
+  }
+ },
+ "08210500": {
+  "istasyon": "Lk Corpus Christi nr Mathis, TX",
+  "lake_id": "7510104563",
+  "pld_ad": "LAKE CORPUS CHRISTI",
+  "pld_alan_km2": 60.4,
+  "p_res_id": "1317",
+  "uzaklik_der": 0.093,
+  "swot_kayit": 113,
+  "usgs_gun": 1217,
+  "q0": {
+   "n": 36,
+   "bias_m": -0.503,
+   "ubrmse_m": 0.045,
+   "R": 0.9989,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.045,
+   "mad_m": 0.045
+  },
+  "q0q1": {
+   "n": 101,
+   "bias_m": -0.494,
+   "ubrmse_m": 0.065,
+   "R": 0.9992,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.065,
+   "mad_m": 0.057
+  }
+ },
+ "08092500": {
+  "istasyon": "Whitney Lk nr Whitney, TX",
+  "lake_id": "7510082223",
+  "pld_ad": "LAKE WHITNEY",
+  "pld_alan_km2": 59.9,
+  "p_res_id": "1247",
+  "uzaklik_der": 0.088,
+  "swot_kayit": 125,
+  "usgs_gun": 1248,
+  "q0": {
+   "n": 95,
+   "bias_m": -0.345,
+   "ubrmse_m": 0.068,
+   "R": 0.9954,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.068,
+   "mad_m": 0.066
+  },
+  "q0q1": {
+   "n": 116,
+   "bias_m": -0.34,
+   "ubrmse_m": 0.072,
+   "R": 0.9952,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.072,
+   "mad_m": 0.067
+  }
+ },
+ "07345900": {
+  "istasyon": "Lk O' the Pines nr Jefferson, TX",
+  "lake_id": "7420014673",
+  "pld_ad": "LAKE OF THE PINES;LAKE O THE PINES;LAKE O' THE PINES",
+  "pld_alan_km2": 59.6,
+  "p_res_id": "1186",
+  "uzaklik_der": 0.103,
+  "swot_kayit": 169,
+  "usgs_gun": 1248,
+  "q0": {
+   "n": 108,
+   "bias_m": -0.434,
+   "ubrmse_m": 0.08,
+   "R": 0.9909,
+   "aykiri": 1,
+   "ubrmse_aykirisiz_m": 0.069,
+   "mad_m": 0.068
+  },
+  "q0q1": {
+   "n": 147,
+   "bias_m": -0.428,
+   "ubrmse_m": 0.074,
+   "R": 0.9916,
+   "aykiri": 1,
+   "ubrmse_aykirisiz_m": 0.065,
+   "mad_m": 0.055
+  }
+ },
+ "08060500": {
+  "istasyon": "Lavon Lk nr Lavon, TX",
+  "lake_id": "7510066823",
+  "pld_ad": "LAVON LAKE",
+  "pld_alan_km2": 58.5,
+  "p_res_id": "1170",
+  "uzaklik_der": 0.052,
+  "swot_kayit": 113,
+  "usgs_gun": 1249,
+  "q0": {
+   "n": 75,
+   "bias_m": -0.396,
+   "ubrmse_m": 0.044,
+   "R": 0.9988,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.044,
+   "mad_m": 0.043
+  },
+  "q0q1": {
+   "n": 83,
+   "bias_m": -0.386,
+   "ubrmse_m": 0.111,
+   "R": 0.9919,
+   "aykiri": 1,
+   "ubrmse_aykirisiz_m": 0.052,
+   "mad_m": 0.044
+  }
+ },
+ "07314800": {
+  "istasyon": "Lk Arrowhead nr Henrietta, TX",
+  "lake_id": "7420003003",
+  "pld_ad": "LAKE ARROWHEAD",
+  "pld_alan_km2": 54.7,
+  "p_res_id": "1139",
+  "uzaklik_der": 0.057,
+  "swot_kayit": 114,
+  "usgs_gun": 1239,
+  "q0": {
+   "n": 99,
+   "bias_m": -0.295,
+   "ubrmse_m": 0.056,
+   "R": 0.9969,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.056,
+   "mad_m": 0.049
+  },
+  "q0q1": {
+   "n": 112,
+   "bias_m": -0.293,
+   "ubrmse_m": 0.057,
+   "R": 0.9972,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.057,
+   "mad_m": 0.048
+  }
+ },
+ "11492200": {
+  "istasyon": "CRATER LAKE NEAR CRATER LAKE, OR",
+  "lake_id": "7740049382",
+  "pld_ad": "CRATER LAKE",
+  "pld_alan_km2": 52.6,
+  "p_res_id": "-99999999",
+  "uzaklik_der": 0.038,
+  "swot_kayit": 114,
+  "usgs_gun": 1248,
+  "q0": {
+   "n": 46,
+   "bias_m": 0.294,
+   "ubrmse_m": 0.973,
+   "R": 0.1394,
+   "aykiri": 1,
+   "ubrmse_aykirisiz_m": 0.502,
+   "mad_m": 0.438
+  },
+  "q0q1": {
+   "n": 72,
+   "bias_m": -0.638,
+   "ubrmse_m": 3.339,
+   "R": 0.2235,
+   "aykiri": 12,
+   "ubrmse_aykirisiz_m": 1.102,
+   "mad_m": 0.829
+  }
+ },
+ "08206900": {
+  "istasyon": "Choke Canyon Res nr Three Rivers, TX",
+  "lake_id": "7510028163",
+  "pld_ad": "CHOKE CANYON;CHOKE CANYON RESERVOIR",
+  "pld_alan_km2": 50.9,
+  "p_res_id": "1316",
+  "uzaklik_der": 0.069,
+  "swot_kayit": 121,
+  "usgs_gun": 1242,
+  "q0": {
+   "n": 21,
+   "bias_m": -0.224,
+   "ubrmse_m": 0.04,
+   "R": 0.9977,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.04,
+   "mad_m": 0.051
+  },
+  "q0q1": {
+   "n": 114,
+   "bias_m": -0.237,
+   "ubrmse_m": 0.092,
+   "R": 0.9984,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.092,
+   "mad_m": 0.073
+  }
+ },
+ "08102000": {
+  "istasyon": "Belton Lk nr Belton, TX",
+  "lake_id": "7510104543",
+  "pld_ad": "BELTON RESERVOIR;BELTON LAKE",
+  "pld_alan_km2": 50.2,
+  "p_res_id": "1273",
+  "uzaklik_der": 0.073,
+  "swot_kayit": 221,
+  "usgs_gun": 1249,
+  "q0": {
+   "n": 155,
+   "bias_m": -0.242,
+   "ubrmse_m": 0.085,
+   "R": 0.9987,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.085,
+   "mad_m": 0.079
+  },
+  "q0q1": {
+   "n": 217,
+   "bias_m": -0.237,
+   "ubrmse_m": 0.084,
+   "R": 0.9992,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.084,
+   "mad_m": 0.073
+  }
+ },
+ "08110460": {
+  "istasyon": "Lk Limestone at Lk Limestone Marina nr Farrar, TX",
+  "lake_id": "7510043303",
+  "pld_ad": "LAKE LIMESTONE",
+  "pld_alan_km2": 47.4,
+  "p_res_id": "1266",
+  "uzaklik_der": 0.03,
+  "swot_kayit": 165,
+  "usgs_gun": 1248,
+  "q0": {
+   "n": 123,
+   "bias_m": -0.252,
+   "ubrmse_m": 0.087,
+   "R": 0.9745,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.087,
+   "mad_m": 0.075
+  },
+  "q0q1": {
+   "n": 162,
+   "bias_m": -0.25,
+   "ubrmse_m": 0.083,
+   "R": 0.9775,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.083,
+   "mad_m": 0.078
+  }
+ },
+ "08110470": {
+  "istasyon": "Lk Limestone nr Marquez, TX",
+  "lake_id": "7510043303",
+  "pld_ad": "LAKE LIMESTONE",
+  "pld_alan_km2": 47.4,
+  "p_res_id": "1266",
+  "uzaklik_der": 0.078,
+  "swot_kayit": 165,
+  "usgs_gun": 1216,
+  "q0": {
+   "n": 117,
+   "bias_m": -0.259,
+   "ubrmse_m": 0.084,
+   "R": 0.9757,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.084,
+   "mad_m": 0.082
+  },
+  "q0q1": {
+   "n": 152,
+   "bias_m": -0.258,
+   "ubrmse_m": 0.08,
+   "R": 0.9778,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.08,
+   "mad_m": 0.075
+  }
+ },
+ "06038000": {
+  "istasyon": "Hebgen Lake near West Yellowstone, MT",
+  "lake_id": "7420088223",
+  "pld_ad": "HEBGEN LAKE",
+  "pld_alan_km2": 47.0,
+  "p_res_id": "364",
+  "uzaklik_der": 0.129,
+  "swot_kayit": 171,
+  "usgs_gun": 1140,
+  "q0": {
+   "n": 62,
+   "bias_m": 0.935,
+   "ubrmse_m": 0.276,
+   "R": 0.8565,
+   "aykiri": 4,
+   "ubrmse_aykirisiz_m": 0.114,
+   "mad_m": 0.106
+  },
+  "q0q1": {
+   "n": 118,
+   "bias_m": 1.517,
+   "ubrmse_m": 1.86,
+   "R": -0.0794,
+   "aykiri": 24,
+   "ubrmse_aykirisiz_m": 0.178,
+   "mad_m": 0.176
+  }
+ },
+ "07342495": {
+  "istasyon": "Jim L. Chapman Lk nr Cooper, TX",
+  "lake_id": "7420000183",
+  "pld_ad": "COOPER LAKE",
+  "pld_alan_km2": 45.5,
+  "p_res_id": "1152",
+  "uzaklik_der": 0.055,
+  "swot_kayit": 223,
+  "usgs_gun": 1238,
+  "q0": {
+   "n": 167,
+   "bias_m": -0.41,
+   "ubrmse_m": 0.08,
+   "R": 0.9926,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.08,
+   "mad_m": 0.069
+  },
+  "q0q1": {
+   "n": 212,
+   "bias_m": -0.41,
+   "ubrmse_m": 0.084,
+   "R": 0.9919,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.084,
+   "mad_m": 0.071
+  }
+ },
+ "08088435": {
+  "istasyon": "Possum Kingdom Lk abv McGinnis Pt nr Graford, TX",
+  "lake_id": "7510093793",
+  "pld_ad": "POSSUM KINGDOM LAKE;POSSUM KINGDOM",
+  "pld_alan_km2": 43.1,
+  "p_res_id": "1176",
+  "uzaklik_der": 0.073,
+  "swot_kayit": 125,
+  "usgs_gun": 1240,
+  "q0": {
+   "n": 95,
+   "bias_m": -0.171,
+   "ubrmse_m": 0.06,
+   "R": 0.9893,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.06,
+   "mad_m": 0.047
+  },
+  "q0q1": {
+   "n": 111,
+   "bias_m": -0.171,
+   "ubrmse_m": 0.062,
+   "R": 0.9879,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.062,
+   "mad_m": 0.047
+  }
+ },
+ "08088440": {
+  "istasyon": "Possum Kingdom Lk at Sandy Beach nr Graford, TX",
+  "lake_id": "7510093793",
+  "pld_ad": "POSSUM KINGDOM LAKE;POSSUM KINGDOM",
+  "pld_alan_km2": 43.1,
+  "p_res_id": "1176",
+  "uzaklik_der": 0.037,
+  "swot_kayit": 125,
+  "usgs_gun": 1240,
+  "q0": {
+   "n": 95,
+   "bias_m": -0.187,
+   "ubrmse_m": 0.056,
+   "R": 0.9905,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.056,
+   "mad_m": 0.045
+  },
+  "q0q1": {
+   "n": 111,
+   "bias_m": -0.189,
+   "ubrmse_m": 0.058,
+   "R": 0.9894,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.058,
+   "mad_m": 0.045
+  }
+ },
+ "08088500": {
+  "istasyon": "Possum Kingdom Lk nr Graford, TX",
+  "lake_id": "7510093793",
+  "pld_ad": "POSSUM KINGDOM LAKE;POSSUM KINGDOM",
+  "pld_alan_km2": 43.1,
+  "p_res_id": "1176",
+  "uzaklik_der": 0.064,
+  "swot_kayit": 125,
+  "usgs_gun": 1246,
+  "q0": {
+   "n": 95,
+   "bias_m": -0.181,
+   "ubrmse_m": 0.056,
+   "R": 0.9905,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.056,
+   "mad_m": 0.042
+  },
+  "q0q1": {
+   "n": 111,
+   "bias_m": -0.183,
+   "ubrmse_m": 0.058,
+   "R": 0.9893,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.058,
+   "mad_m": 0.041
+  }
+ },
+ "08109900": {
+  "istasyon": "Somerville Lk nr Somerville, TX",
+  "lake_id": "7510054813",
+  "pld_ad": "SOMERVILLE LAKE;SOMERVILLE RESERVOIR",
+  "pld_alan_km2": 42.5,
+  "p_res_id": "1296",
+  "uzaklik_der": 0.06,
+  "swot_kayit": 108,
+  "usgs_gun": 1239,
+  "q0": {
+   "n": 77,
+   "bias_m": -0.257,
+   "ubrmse_m": 0.064,
+   "R": 0.9953,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.064,
+   "mad_m": 0.054
+  },
+  "q0q1": {
+   "n": 89,
+   "bias_m": -0.257,
+   "ubrmse_m": 0.073,
+   "R": 0.9934,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.073,
+   "mad_m": 0.057
+  }
+ },
+ "07344488": {
+  "istasyon": "Monticello Res nr Mount Pleasant, TX",
+  "lake_id": "7420030193",
+  "pld_ad": "LAKE BOB SANDLIN",
+  "pld_alan_km2": 39.7,
+  "p_res_id": "1163",
+  "uzaklik_der": 0.035,
+  "swot_kayit": 113,
+  "usgs_gun": 1249,
+  "q0": {
+   "n": 39,
+   "bias_m": -0.402,
+   "ubrmse_m": 0.062,
+   "R": 0.9799,
+   "aykiri": 1,
+   "ubrmse_aykirisiz_m": 0.055,
+   "mad_m": 0.036
+  },
+  "q0q1": {
+   "n": 42,
+   "bias_m": -0.413,
+   "ubrmse_m": 0.089,
+   "R": 0.9555,
+   "aykiri": 2,
+   "ubrmse_aykirisiz_m": 0.054,
+   "mad_m": 0.036
+  }
+ },
+ "07344489": {
+  "istasyon": "Lk Bob Sandlin nr Mount Pleasant, TX",
+  "lake_id": "7420030193",
+  "pld_ad": "LAKE BOB SANDLIN",
+  "pld_alan_km2": 39.7,
+  "p_res_id": "1163",
+  "uzaklik_der": 0.07,
+  "swot_kayit": 113,
+  "usgs_gun": 1249,
+  "q0": {
+   "n": 39,
+   "bias_m": -0.444,
+   "ubrmse_m": 0.052,
+   "R": 0.9843,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.052,
+   "mad_m": 0.045
+  },
+  "q0q1": {
+   "n": 42,
+   "bias_m": -0.453,
+   "ubrmse_m": 0.074,
+   "R": 0.9672,
+   "aykiri": 1,
+   "ubrmse_aykirisiz_m": 0.051,
+   "mad_m": 0.041
+  }
+ },
+ "08061550": {
+  "istasyon": "Lk Ray Hubbard nr Forney, TX",
+  "lake_id": "7510035693",
+  "pld_ad": "LAKE RAY HUBBARD;RAY HUBBARD LAKE",
+  "pld_alan_km2": 39.2,
+  "p_res_id": "1183",
+  "uzaklik_der": 0.052,
+  "swot_kayit": 57,
+  "usgs_gun": 1249,
+  "q0": {
+   "n": 52,
+   "bias_m": -0.351,
+   "ubrmse_m": 0.06,
+   "R": 0.99,
+   "aykiri": 1,
+   "ubrmse_aykirisiz_m": 0.052,
+   "mad_m": 0.042
+  },
+  "q0q1": {
+   "n": 56,
+   "bias_m": -0.354,
+   "ubrmse_m": 0.062,
+   "R": 0.9891,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.062,
+   "mad_m": 0.054
+  }
+ },
+ "08164525": {
+  "istasyon": "Lk Texana nr Edna, TX",
+  "lake_id": "7510020133",
+  "pld_ad": "LAKE TEXANA",
+  "pld_alan_km2": 31.9,
+  "p_res_id": "1312",
+  "uzaklik_der": 0.063,
+  "swot_kayit": 108,
+  "usgs_gun": 1223,
+  "q0": {
+   "n": 79,
+   "bias_m": -0.321,
+   "ubrmse_m": 0.092,
+   "R": 0.9929,
+   "aykiri": 3,
+   "ubrmse_aykirisiz_m": 0.057,
+   "mad_m": 0.056
+  },
+  "q0q1": {
+   "n": 91,
+   "bias_m": -0.496,
+   "ubrmse_m": 1.252,
+   "R": 0.5139,
+   "aykiri": 4,
+   "ubrmse_aykirisiz_m": 0.074,
+   "mad_m": 0.061
+  }
+ },
+ "08045000": {
+  "istasyon": "Eagle Mtn Res abv Ft Worth, TX",
+  "lake_id": "7510104533",
+  "pld_ad": "no_data",
+  "pld_alan_km2": 30.3,
+  "p_res_id": "1177",
+  "uzaklik_der": 0.055,
+  "swot_kayit": 107,
+  "usgs_gun": 1245,
+  "q0": {
+   "n": 78,
+   "bias_m": -0.29,
+   "ubrmse_m": 0.033,
+   "R": 0.999,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.033,
+   "mad_m": 0.031
+  },
+  "q0q1": {
+   "n": 88,
+   "bias_m": -0.287,
+   "ubrmse_m": 0.035,
+   "R": 0.9989,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.035,
+   "mad_m": 0.032
+  }
+ },
+ "08043000": {
+  "istasyon": "Bridgeport Res abv Bridgeport, TX",
+  "lake_id": "7510091793",
+  "pld_ad": "LAKE BRIDGEPORT",
+  "pld_alan_km2": 29.6,
+  "p_res_id": "1159",
+  "uzaklik_der": 0.027,
+  "swot_kayit": 106,
+  "usgs_gun": 1234,
+  "q0": {
+   "n": 85,
+   "bias_m": -0.376,
+   "ubrmse_m": 0.049,
+   "R": 0.9995,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.049,
+   "mad_m": 0.04
+  },
+  "q0q1": {
+   "n": 104,
+   "bias_m": -0.366,
+   "ubrmse_m": 0.087,
+   "R": 0.9983,
+   "aykiri": 2,
+   "ubrmse_aykirisiz_m": 0.051,
+   "mad_m": 0.046
+  }
+ },
+ "08095550": {
+  "istasyon": "Waco Lk nr Waco, TX",
+  "lake_id": "7510080543",
+  "pld_ad": "LAKE WACO;WACO LAKE",
+  "pld_alan_km2": 28.4,
+  "p_res_id": "1254",
+  "uzaklik_der": 0.037,
+  "swot_kayit": 108,
+  "usgs_gun": 1249,
+  "q0": {
+   "n": 80,
+   "bias_m": -0.327,
+   "ubrmse_m": 0.067,
+   "R": 0.998,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.067,
+   "mad_m": 0.067
+  },
+  "q0q1": {
+   "n": 93,
+   "bias_m": -0.329,
+   "ubrmse_m": 0.071,
+   "R": 0.9985,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.071,
+   "mad_m": 0.063
+  }
+ },
+ "08410000": {
+  "istasyon": "Red Bluff Res nr Orla, TX",
+  "lake_id": "7520006833",
+  "pld_ad": "RED BLUFF RESERVOIR",
+  "pld_alan_km2": 27.5,
+  "p_res_id": "1242",
+  "uzaklik_der": 0.05,
+  "swot_kayit": 167,
+  "usgs_gun": 1231,
+  "q0": {
+   "n": 88,
+   "bias_m": -0.289,
+   "ubrmse_m": 0.089,
+   "R": 0.9913,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.089,
+   "mad_m": 0.079
+  },
+  "q0q1": {
+   "n": 151,
+   "bias_m": 0.786,
+   "ubrmse_m": 4.522,
+   "R": 0.1342,
+   "aykiri": 19,
+   "ubrmse_aykirisiz_m": 0.101,
+   "mad_m": 0.102
+  }
+ },
+ "08167700": {
+  "istasyon": "Canyon Lk nr New Braunfels, TX",
+  "lake_id": "7510087413",
+  "pld_ad": "CANYON LAKE",
+  "pld_alan_km2": 27.3,
+  "p_res_id": "1302",
+  "uzaklik_der": 0.048,
+  "swot_kayit": 113,
+  "usgs_gun": 1245,
+  "q0": {
+   "n": 60,
+   "bias_m": -0.083,
+   "ubrmse_m": 0.043,
+   "R": 0.9999,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.043,
+   "mad_m": 0.045
+  },
+  "q0q1": {
+   "n": 95,
+   "bias_m": -0.051,
+   "ubrmse_m": 0.137,
+   "R": 0.9986,
+   "aykiri": 2,
+   "ubrmse_aykirisiz_m": 0.056,
+   "mad_m": 0.052
+  }
+ },
+ "08040000": {
+  "istasyon": "B. A. Steinhagen Lk at Town Bluff, TX",
+  "lake_id": "7510134953",
+  "pld_ad": "BA STEINHAGEN LAKE;B A STEINHAGEN LAKE",
+  "pld_alan_km2": 25.3,
+  "p_res_id": "1279",
+  "uzaklik_der": 0.047,
+  "swot_kayit": 113,
+  "usgs_gun": 1242,
+  "q0": {
+   "n": 60,
+   "bias_m": -0.471,
+   "ubrmse_m": 0.055,
+   "R": 0.8098,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.055,
+   "mad_m": 0.051
+  },
+  "q0q1": {
+   "n": 79,
+   "bias_m": -0.489,
+   "ubrmse_m": 0.093,
+   "R": 0.7167,
+   "aykiri": 2,
+   "ubrmse_aykirisiz_m": 0.067,
+   "mad_m": 0.059
+  }
+ },
+ "08049800": {
+  "istasyon": "Joe Pool Lk nr Duncanville, TX",
+  "lake_id": "7510104503",
+  "pld_ad": "JOE POOL LAKE",
+  "pld_alan_km2": 24.6,
+  "p_res_id": "1197",
+  "uzaklik_der": 0.039,
+  "swot_kayit": 109,
+  "usgs_gun": 1246,
+  "q0": {
+   "n": 87,
+   "bias_m": -0.544,
+   "ubrmse_m": 0.06,
+   "R": 0.993,
+   "aykiri": 0,
+   "ubrmse_aykirisiz_m": 0.06,
+   "mad_m": 0.049
+  },
+  "q0q1": {
+   "n": 105,
+   "bias_m": -0.54,
+   "ubrmse_m": 0.062,
+   "R": 0.9926,
+   "aykiri": 1,
+   "ubrmse_aykirisiz_m": 0.058,
+   "mad_m": 0.046
+  }
+ }
+}
