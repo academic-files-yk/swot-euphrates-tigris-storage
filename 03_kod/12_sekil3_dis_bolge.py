@@ -74,10 +74,14 @@ def main():
     fig.tight_layout(w_pad=1.2)
     kaydet(fig, "Fig3", SEKIL)
 
+    def yuv1(x):  # yarım-yukarı; Tablo 2a'daki m cinsinden değerle aynı kural (2026-12-17)
+        from decimal import Decimal, ROUND_HALF_UP
+        return float(Decimal(repr(x)).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP))
+
     say = json.load(open(SONUC / "sayilar.json"))
     for s, m1, m2 in zip(SZ, med_ub, med_dh):
-        say[f"sekil3_ubrmse_med_cm_{s}"] = round(m1, 1)
-        say[f"sekil3_rmse_dh_med_cm_{s}"] = round(m2, 1)
+        say[f"sekil3_ubrmse_med_cm_{s}"] = yuv1(m1)
+        say[f"sekil3_rmse_dh_med_cm_{s}"] = yuv1(m2)
     for s, r in rho.items():
         say[f"sekil3_rho_q0_fark_{s}"] = round(float(r.statistic), 2)
         say[f"sekil3_p_q0_fark_{s}"] = round(float(r.pvalue), 3)

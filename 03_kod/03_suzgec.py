@@ -6,11 +6,11 @@ Girdi : Hydrocron LakeSP_D PriorLake serisi, HALF'ın istediği alanlarla (04_so
 Süzgeçler (ön kayıt §4.1):
   S0  quality_f == 0 (resmî).
   S1  quality_f ∈ {0,1} + hazne başına |wse − medyan| ≤ k·1,4826·MAD, k = 5 (S1k3: k = 3, §4.4 duyarlılığı).
-  S2  SQRTL (doi:10.3390/rs18101609): quality_f == 0 ∪ (quality_f == 1 ∩ kesme mesafesi sınırlı). kesme mesafesi aralığı nominal KaRIn şeridi
-      10 km ≤ |xtrk_dist| ≤ 60 km → "S2*" (yayımlanmış 8,1–58,1 km penceresi: 23_s2_duyarlilik.sh).
+  S2  SQRTL (doi:10.3390/rs18101609): quality_f == 0 ∪ (quality_f == 1 ∩ kesme mesafesi sınırlı). Nominal KaRIn şeridi
+      10 km ≤ |xtrk_dist| ≤ 60 km alındı → "S2*"; yayımlanmış 8,1–58,1 km penceresi 23_s2_duyarlilik.sh ile sınanır.
   S3  HALF v1 (Trudel vd. 2026, açık kod doi:10.5281/zenodo.20779362; GitHub LARIC-jw/HALF commit cb0047e, MIT;
       _dis/half_v1_functions.py değiştirilmeden): yazarların half_v1_run.py varsayılanlarıyla strict → lenient → Tukey hiyerarşisi
-      + geçişler arası (intra-cycle) düzeltme. Sınırlılık: HALF LakeSP C sürümünde ayarlandı; biz D sürümü kullanıyoruz.
+      + geçişler arası (intra-cycle) düzeltme. HALF sınıflandırıcısı LakeSP'nin hem C hem D sürümünün kalite değişkenleriyle eğitildi (Trudel vd. 2026).
 Tekrar eden kayıtlar: Hydrocron aynı geçişi birden çok crid (yeniden işleme) ile döndürebilir. Ana seri her (hazne, time)
 için ilk kaydı tutar (HALF'ın kendi kuralı: drop_duplicates('time')); crid farkları ayrıca crid_kirilma.csv'de (KEŞİF).
 Tişrin iki PLD nesnesi geçiş başına tisrin_birlestir() ile tek kayda indirilir (04_sonuc/hydrocron_birlesik.csv).

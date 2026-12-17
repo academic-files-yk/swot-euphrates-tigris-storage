@@ -64,7 +64,7 @@ def tablo3(say):
                   "ubRMSE (m)": f"{o['ubrmse_m']['medyan']:.3f} [{o['ubrmse_m']['ga95'][0]:.3f}–{o['ubrmse_m']['ga95'][1]:.3f}]",
                   "Aylık Δh RMSE (m)": f"{o['rmse_dh_ay_m']['medyan']:.3f} [{o['rmse_dh_ay_m']['ga95'][0]:.3f}–{o['rmse_dh_ay_m']['ga95'][1]:.3f}]",
                   "P95 mutlak hata (m)": f"{o['p95_abs_m']['medyan']:.3f}", "Yanlılık (m)": "—",
-                  "Tutma": f"{o['tutma_medyan']:.2f}"})
+                  "Tutma": f"{o['tutma_medyan']:.3f}"})
     b = pd.read_csv(SONUC / "bagimsiz_atl13.csv")  # 16_sekil4 ile aynı fark (SWOT − ATL13)
     rng = np.random.default_rng(42)
     for u in UYE:

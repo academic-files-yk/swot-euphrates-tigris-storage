@@ -4,11 +4,11 @@
  "pld_kimlik_sayisi": 11,
  "pld_grand_bagli": 5,
  "pld_toplam_alan_km2": 4593.5,
- "hc_kayit": 2718,
- "hc_gecerli": 2099,
+ "hc_kayit": 2711,
+ "hc_gecerli": 2094,
  "hc_q": {
   "0": 665,
-  "1": 1164,
+  "1": 1159,
   "2": 163,
   "3": 107
  },
@@ -17,7 +17,7 @@
   "203"
  ],
  "hc_ilk": "2023-07-27T02:46:50Z",
- "hc_son": "2026-11-29T15:32:59Z",
+ "hc_son": "2026-11-28T15:32:32Z",
  "suzgec": {
   "n_gecerli_kayit": 1923,
   "n_tekil": 1909,
@@ -2693,7 +2693,7 @@
  "sekil1_S0_toplam": 627,
  "sekil1_S0_sifir_hazne": 2,
  "sekil3_ubrmse_med_cm_S0": 6.7,
- "sekil3_rmse_dh_med_cm_S0": 7.8,
+ "sekil3_rmse_dh_med_cm_S0": 7.9,
  "sekil3_ubrmse_med_cm_S1": 8.4,
  "sekil3_rmse_dh_med_cm_S1": 8.8,
  "sekil3_ubrmse_med_cm_S2": 8.4,
@@ -2849,7 +2849,7 @@
    8
   ],
   "SY_K0_tum": [
-   -4.37,
+   -4.36,
    12
   ],
   "TR_K0_tum": [
@@ -2861,7 +2861,7 @@
    16
   ],
   "SY_K0_tutarli": [
-   -4.37,
+   -4.36,
    12
   ],
   "TR_K0_tutarli": [
@@ -2877,7 +2877,7 @@
    8
   ],
   "SY_K8_tum": [
-   -4.37,
+   -4.36,
    12
   ],
   "TR_K8_tum": [
@@ -2889,7 +2889,7 @@
    16
   ],
   "SY_K8_tutarli": [
-   -4.37,
+   -4.36,
    12
   ],
   "TR_K8_tutarli": [
@@ -3054,5 +3054,6 @@
   "S1": 125,
   "S2": 117,
   "S3": 103
- }
+ },
+ "pld_toplam_alan_km2_not": "poligon_km2 toplamı; metinde ve Tablo 1'de PLD ref_area_km2 toplamı (4592.8 km²) kullanılır"
 }
