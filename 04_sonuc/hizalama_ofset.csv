@@ -9,8 +9,8 @@ S0,Birecik,TR,PGD,0,0.0,,yok
 S0,Birecik,TR,PID,0,0.0,,yok
 S0,Ilisu,TR,PGD,0,0.0,,yok
 S0,Ilisu,TR,PID,0,0.0,,yok
-S0,Tisrin,SY,PGD,2,-0.152,0.076,hazne
-S0,Tisrin,SY,PID,1,-0.152,0.0,hazne
+S0,Tisrin,SY,PGD,2,-0.109,0.042,hazne
+S0,Tisrin,SY,PID,1,-0.109,0.0,hazne
 S0,Tabka_Esad,SY,PGD,3,0.025,0.009,zincir
 S0,Tabka_Esad,SY,PID,6,-0.089,0.09,zincir
 S0,Musul,IQ,PGD,1,0.0,0.0,yok
@@ -29,8 +29,8 @@ S1,Birecik,TR,PGD,3,-0.057,0.113,zincir
 S1,Birecik,TR,PID,4,-0.035,0.046,zincir
 S1,Ilisu,TR,PGD,7,-7.492,0.997,zincir
 S1,Ilisu,TR,PID,7,-0.158,0.179,zincir
-S1,Tisrin,SY,PGD,3,-0.175,0.018,zincir
-S1,Tisrin,SY,PID,2,-0.163,0.005,hazne
+S1,Tisrin,SY,PGD,3,-0.109,0.085,zincir
+S1,Tisrin,SY,PID,1,-0.131,0.0,hazne
 S1,Tabka_Esad,SY,PGD,4,0.004,0.025,zincir
 S1,Tabka_Esad,SY,PID,7,-0.064,0.05,zincir
 S1,Musul,IQ,PGD,2,-0.216,0.241,hazne
@@ -49,8 +49,8 @@ S1k3,Birecik,TR,PGD,3,-0.057,0.113,zincir
 S1k3,Birecik,TR,PID,4,-0.035,0.046,zincir
 S1k3,Ilisu,TR,PGD,7,-7.492,0.997,zincir
 S1k3,Ilisu,TR,PID,7,-0.158,0.179,zincir
-S1k3,Tisrin,SY,PGD,3,-0.175,0.018,zincir
-S1k3,Tisrin,SY,PID,2,-0.163,0.005,hazne
+S1k3,Tisrin,SY,PGD,3,-0.109,0.085,zincir
+S1k3,Tisrin,SY,PID,1,-0.131,0.0,hazne
 S1k3,Tabka_Esad,SY,PGD,4,0.004,0.025,zincir
 S1k3,Tabka_Esad,SY,PID,7,-0.064,0.05,zincir
 S1k3,Musul,IQ,PGD,2,-0.216,0.241,hazne
@@ -69,8 +69,8 @@ S2,Birecik,TR,PGD,3,-0.057,0.113,zincir
 S2,Birecik,TR,PID,4,-0.035,0.046,zincir
 S2,Ilisu,TR,PGD,4,-6.435,2.058,zincir
 S2,Ilisu,TR,PID,6,-0.156,0.098,zincir
-S2,Tisrin,SY,PGD,3,-0.175,0.018,zincir
-S2,Tisrin,SY,PID,2,-0.163,0.005,hazne
+S2,Tisrin,SY,PGD,3,-0.109,0.085,zincir
+S2,Tisrin,SY,PID,1,-0.131,0.0,hazne
 S2,Tabka_Esad,SY,PGD,4,0.004,0.025,zincir
 S2,Tabka_Esad,SY,PID,7,-0.064,0.05,zincir
 S2,Musul,IQ,PGD,2,-0.216,0.241,hazne
@@ -89,8 +89,8 @@ S3,Birecik,TR,PGD,3,-0.057,0.113,zincir
 S3,Birecik,TR,PID,4,-0.035,0.046,zincir
 S3,Ilisu,TR,PGD,1,-0.153,0.0,hazne
 S3,Ilisu,TR,PID,6,-0.156,0.098,zincir
-S3,Tisrin,SY,PGD,2,-0.163,0.076,hazne
-S3,Tisrin,SY,PID,1,-0.163,0.0,hazne
+S3,Tisrin,SY,PGD,2,0.0,0.042,yok
+S3,Tisrin,SY,PID,0,0.0,,yok
 S3,Tabka_Esad,SY,PGD,4,0.004,0.025,zincir
 S3,Tabka_Esad,SY,PID,7,-0.064,0.05,zincir
 S3,Musul,IQ,PGD,2,-0.216,0.241,hazne

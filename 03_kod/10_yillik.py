@@ -45,6 +45,8 @@ h1 = pd.read_csv(SONUC / "hipsometri_h1_egri.csv")
 h1 = h1[h1["yontem"] == "H1"].set_index("hazne")
 e = pd.DataFrame([dict(r, hazne=hz) for hz, rs in json.loads(ATL13.read_text())["eslesme"].items() for r in rs])
 e["anahtar"] = e["swot_zaman"].str[:19]
+_es = pd.read_csv(SONUC / "tisrin_zaman_esleme.csv").set_index("diger_zaman")["tutulan_zaman"]  # Tişrin birleşik kayıt
+e["anahtar"] = e["anahtar"].map(_es).fillna(e["anahtar"])
 s["anahtar"] = s["time_str"].str[:19]
 m = e.merge(s.drop_duplicates(["hazne", "anahtar"]), on=["hazne", "anahtar"], how="inner", validate="many_to_one")
 m = m[m["S0"].astype(bool)]
@@ -71,7 +73,7 @@ print("düşen:", {hz: t["neden"] for hz, t in tani.items() if not t["tutarli"]}
 # --- (a) yıllık ΔS -------------------------------------------------------------------------------------------
 satir = []
 for r in egri.dropna(subset=["a"]).itertuples():
-    for S in S_UYE:
+    for S in (S_UYE if getattr(r, "S", "tum") == "tum" else [r.S]):  # V1 eğrisi üye başına (09)
         col = f"h_{r.V}_{S}"
         hs = s.loc[(s["hazne"] == r.hazne) & s[col].notna()].groupby("ay")[col].median()
         for y in YILLAR:

@@ -4,6 +4,8 @@ Code and derived data for the manuscript
 
 > Kaya, Y. *Where does the uncertainty come from? Decomposing SWOT-based reservoir storage change in the transboundary Euphrates–Tigris basin.* Submitted to *Water Resources Research*.
 
+Tishrin is delivered as two PLD objects; `03_suzgec.py` merges them per overpass (summed area, the quality flag of the larger object, and the area-weighted level of the parts flagged at least as well as that object). The alternative rule that takes the worse flag is available through `M001_TISRIN_KURAL=kotu`.
+
 The analysis builds a 16-member factorial ensemble (observation filter S × hypsometry H × vertical alignment V) of monthly storage change for ten reservoirs of the Euphrates–Tigris basin from SWOT LakeSP (version D) observations, decomposes the ensemble spread into its sources, and validates the filters against USGS lake gauges and ICESat-2 ATL13.
 
 ## Repository structure
@@ -52,6 +54,8 @@ Sensitivity and exploratory runs (each works on a temporary copy and writes only
 bash 03_kod/23_s2_duyarlilik.sh        # published SQRTL cross-track window (8.1–58.1 km) for S2*
 bash 03_kod/27_h1dw_duyarlilik.sh      # Dynamic World instead of MNDWI water area in H1
 bash 03_kod/24_tabqa_aykiri_kesif.sh   # without the single q0 Tabqa record of 31 Dec 2025
+bash 03_kod/29_h1kis_duyarlilik.sh     # H1 curves fitted without the December–March optical scenes
+python 03_kod/28_s_uyesiz_kesif.py     # annual totals of the ensemble members other than S0
 python 03_kod/26_aylik_pay_dagilim.py  # month-by-month distribution of the filter share
 ```
 

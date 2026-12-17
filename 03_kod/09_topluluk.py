@@ -33,11 +33,22 @@ s["ay"] = s["datetime"].dt.to_period("M")
 for u in S_UYE:
     s[f"h_V0_{u}"] = np.where(s[u].astype(bool), s["wse_adj_S3"] if u == "S3" else s["wse"], np.nan)
     s[f"h_V1_{u}"] = w[f"wse_V1_{u}"]
-v1_s1 = s.set_index(["hazne", "time"])["h_V1_S1"]
-v1_s1 = v1_s1[~v1_s1.index.duplicated()]  # Tişrin iki PLD kimliği aynı zaman/WSE
+# V1 eğrisi her S üyesi için o üyenin zincir kaymalarıyla: eğri çiftleri ile üye seviyeleri
+# aynı düşey referansı paylaşır; doğrusal A(h)'de sabit kayma ΔS'yi değiştirmez, yalnız zincirler arası basamak etkiler.
+OFS = pd.read_csv(SONUC / "hizalama_ofset.csv").set_index(["uye", "hazne", "zincir"])["ofset_m"]
+ZINCIR = s.assign(z=np.where(s["crid"] == "PGD0", "PGD", "PID")).drop_duplicates(["hazne", "time"]).set_index(["hazne", "time"])["z"]
+
+
+def v1_hizala(g, uye):
+    z = ZINCIR.reindex(list(zip(g["hazne"], g["time"])))
+    if z.isna().any():  # optik çiftin zamanı gözlem tablosunda yoksa zincir bilinmez → çift atılır
+        g = g[z.notna().to_numpy()].copy(); z = z.dropna()
+    of = OFS.reindex(list(zip([uye] * len(g), g["hazne"], z.to_numpy()))).fillna(0).to_numpy()
+    g = g.copy(); g["wse"] = g["wse"].to_numpy() - of
+    return g
 
 # --- H0 çiftleri (04_hipsometri ile aynı) -----------------------------------------------------------------
-h = pd.read_csv(SONUC / "hydrocron_tam.csv", dtype={"lake_id": str, "crid": str})
+h = pd.read_csv(SONUC / "hydrocron_birlesik.csv", dtype={"lake_id": str, "crid": str})
 h = h[(h["time"] != FILL) & (h["wse"] != FILL)]
 ek = h[["hazne", "lake_id", "time", "crid", "partial_f", "p_ref_area"]].drop_duplicates(
     subset=["hazne", "lake_id", "time", "crid"])
@@ -120,28 +131,27 @@ def calistir(hk):
     for hz in ULKE:
         for H in H_UYE:
             for V in V_UYE:
-                g = cf[H][cf[H]["hazne"] == hz].copy()
-                if V == "V1":
-                    g["wse"] = v1_s1.reindex(list(zip(g["hazne"], g["time"]))).to_numpy()
-                    g = g.dropna(subset=["wse"])
-                e = egri_kur(g)
-                kaynak = H
-                if e is None and H == "H0":  # kural: seçenek yok → H1 ile doldur
-                    g = cf["H1"][cf["H1"]["hazne"] == hz].copy()
+                for S_e in (["tum"] if V == "V0" else S_UYE):
+                    g = cf[H][cf[H]["hazne"] == hz].copy()
                     if V == "V1":
-                        g["wse"] = v1_s1.reindex(list(zip(g["hazne"], g["time"]))).to_numpy()
-                        g = g.dropna(subset=["wse"])
-                    e, kaynak = egri_kur(g), "H1(dolgu)"
-                egri.append({"kural": hk, "hazne": hz, "H": H, "V": V, "kaynak": kaynak, "n_cift": len(g),
-                             "a": float(e[0]) if e else np.nan, "b": float(e[1]) if e else np.nan,  # 10_yillik için (2026-12-07)
-                             "b_km2_m": round(float(e[1]), 3) if e else np.nan,
-                             "b_lo": round(float(e[2]), 3) if e else np.nan})
-                if e is None:
-                    continue
-                for S in S_UYE:
-                    m = (s["hazne"] == hz) & s[f"h_{V}_{S}"].notna()
-                    for ay, v in aylik_dS(s.loc[m, f"h_{V}_{S}"], s.loc[m, "ay"], e[0], e[1]).items():
-                        dS.append({"kural": hk, "hazne": hz, "ulke": ULKE[hz], "ay": ay, "S": S, "H": H, "V": V, "dS_hm3": v})
+                        g = v1_hizala(g, S_e)
+                    e = egri_kur(g)
+                    kaynak = H
+                    if e is None and H == "H0":  # kural: seçenek yok → H1 ile doldur
+                        g = cf["H1"][cf["H1"]["hazne"] == hz].copy()
+                        if V == "V1":
+                            g = v1_hizala(g, S_e)
+                        e, kaynak = egri_kur(g), "H1(dolgu)"
+                    egri.append({"kural": hk, "hazne": hz, "S": S_e, "H": H, "V": V, "kaynak": kaynak, "n_cift": len(g),
+                                 "a": float(e[0]) if e else np.nan, "b": float(e[1]) if e else np.nan,
+                                 "b_km2_m": round(float(e[1]), 3) if e else np.nan,
+                                 "b_lo": round(float(e[2]), 3) if e else np.nan})
+                    if e is None:
+                        continue
+                    for S in (S_UYE if S_e == "tum" else [S_e]):
+                        m = (s["hazne"] == hz) & s[f"h_{V}_{S}"].notna()
+                        for ay, v in aylik_dS(s.loc[m, f"h_{V}_{S}"], s.loc[m, "ay"], e[0], e[1]).items():
+                            dS.append({"kural": hk, "hazne": hz, "ulke": ULKE[hz], "ay": ay, "S": S, "H": H, "V": V, "dS_hm3": v})
     return pd.DataFrame(egri), pd.DataFrame(dS)
 
 

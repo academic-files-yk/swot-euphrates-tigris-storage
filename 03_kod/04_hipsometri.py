@@ -27,7 +27,7 @@ EN_AZ_CIFT, EN_AZ_ARALIK = 8, 1.0
 ASIRI = 1.5
 
 s = pd.read_csv(SONUC / "suzgec_gozlem.csv", dtype={"lake_id": str, "crid": str})
-h = pd.read_csv(SONUC / "hydrocron_tam.csv", dtype={"lake_id": str, "crid": str})
+h = pd.read_csv(SONUC / "hydrocron_birlesik.csv", dtype={"lake_id": str, "crid": str})
 h = h[(h["time"] != FILL) & (h["wse"] != FILL)]
 ek = h[["hazne", "lake_id", "time", "crid", "partial_f", "p_ref_area", "dark_frac"]].drop_duplicates(
     subset=["hazne", "lake_id", "time", "crid"])

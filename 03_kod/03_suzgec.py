@@ -13,10 +13,11 @@ Süzgeçler (ön kayıt §4.1):
       + geçişler arası (intra-cycle) düzeltme. Sınırlılık: HALF LakeSP C sürümünde ayarlandı; biz D sürümü kullanıyoruz.
 Tekrar eden kayıtlar: Hydrocron aynı geçişi birden çok crid (yeniden işleme) ile döndürebilir. Ana seri her (hazne, time)
 için ilk kaydı tutar (HALF'ın kendi kuralı: drop_duplicates('time')); crid farkları ayrıca crid_kirilma.csv'de (KEŞİF).
-Tişrin iki PLD kimliği aynı gözlenen gölü verir (A3) → hazne düzeyinde time tekrarı atılır.
+Tişrin iki PLD nesnesi geçiş başına tisrin_birlestir() ile tek kayda indirilir (04_sonuc/hydrocron_birlesik.csv).
 Zaman: UTC (LakeSP time = 2000-01-01'den saniye)."""
 import io
 import json
+import os
 import sys
 import warnings
 from pathlib import Path
@@ -64,6 +65,45 @@ def indir():
 ham = (indir() if "--yenile" in sys.argv or not (SONUC / "hydrocron_tam.csv").exists()
        else pd.read_csv(SONUC / "hydrocron_tam.csv", dtype={"lake_id": str, "crid": str}))
 print("şema:", list(ham.columns))
+
+
+def tisrin_birlestir(h, kural="buyuk"):
+    """Tişrin iki PLD nesnesi (2940021293, 2940021223) aynı geçişte 3–4 sn arayla ayrı kayıt verir (WSE farkı medyan 2,8 cm).
+    Geçiş başına tek kayıt. kural="buyuk" (ana): quality_f = büyük nesnenin (alanın ~%60'ı) bayrağı;
+    WSE yalnız bayrağı bu bayrağa eşit ya da daha iyi parçalardan alan ağırlıklı; alan ve p_ref_area tüm geçerli parçaların
+    toplamı; bir parça geçersiz/kısmiyse partial_f = 1; zaman damgası ve kimlik büyük nesneden. kural="kotu" (duyarlılık):
+    quality_f = parçaların en kötüsü, WSE tüm geçerli parçalardan."""
+    T, D = h[h["hazne"] == "Tisrin"].copy(), h[h["hazne"] != "Tisrin"]
+    BUYUK = "2940021293"
+    sat, es = [], []
+    for _, g in T.groupby(["cycle_id", "pass_id"], sort=False):
+        ok = g[(g["wse"] != FILL) & g["wse"].notna()]
+        if ok.empty:
+            sat.append(g.iloc[0]); continue
+        a = ok["area_total"].where(ok["area_total"] != FILL).fillna(0).clip(lower=0)
+        taban = (ok[ok["lake_id"].astype(str) == BUYUK].iloc[0] if (ok["lake_id"].astype(str) == BUYUK).any() else ok.loc[a.idxmax()]).copy()
+        if kural == "buyuk":
+            f = taban["quality_f"]; sec = ok[ok["quality_f"] <= f]
+        else:
+            f = ok["quality_f"].max(); sec = ok
+        aw = a.loc[sec.index]; w = aw / aw.sum() if aw.sum() > 0 else pd.Series(1 / len(sec), index=sec.index)
+        taban["wse"] = float((sec["wse"] * w).sum())
+        taban["quality_f"] = f
+        taban["area_total"] = float(a.sum())
+        taban["p_ref_area"] = float(g["p_ref_area"].where(g["p_ref_area"] != FILL).drop_duplicates().sum())
+        taban["dark_frac"] = float((ok["dark_frac"].where(ok["dark_frac"] != FILL).fillna(0) * (a / a.sum() if a.sum() > 0 else 1 / len(ok))).sum())
+        for c in ("xovr_cal_q", "wse_u", "wse_std"):
+            taban[c] = sec[c].where(sec[c] != FILL).max()
+        taban["partial_f"] = 1 if (len(ok) < g["lake_id"].nunique() or (ok["partial_f"] == 1).any()) else 0
+        sat.append(taban)
+        for k in g["time_str"].str[:19]:
+            es.append({"diger_zaman": k, "tutulan_zaman": taban["time_str"][:19]})
+    pd.DataFrame(es).drop_duplicates("diger_zaman").to_csv(SONUC / "tisrin_zaman_esleme.csv", index=False)
+    return pd.concat([D, pd.DataFrame(sat)], ignore_index=True)
+
+
+ham = tisrin_birlestir(ham, kural=os.environ.get("M001_TISRIN_KURAL", "buyuk"))
+ham.to_csv(SONUC / "hydrocron_birlesik.csv", index=False)
 d = ham[(ham["time"] != FILL) & (ham["wse"] != FILL) & ham["time"].notna() & ham["wse"].notna()].copy()
 for c in ("wse_u", "wse_std", "xtrk_dist"):
     d[c] = d[c].mask(d[c] == FILL, np.nan)

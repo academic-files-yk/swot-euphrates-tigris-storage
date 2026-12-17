@@ -31,6 +31,8 @@ def eslesme():
     s["anahtar"] = s["time_str"].str[:19]
     e = pd.DataFrame([dict(r, hazne=hz) for hz, rs in json.loads(ATL13.read_text())["eslesme"].items() for r in rs])
     e["anahtar"] = e["swot_zaman"].str[:19]
+    _es = pd.read_csv(SONUC / "tisrin_zaman_esleme.csv").set_index("diger_zaman")["tutulan_zaman"]  # Tişrin birleşik kayıt
+    e["anahtar"] = e["anahtar"].map(_es).fillna(e["anahtar"])
     g = s.drop_duplicates(["hazne", "anahtar"])  # Tişrin iki PLD kimliği (07_hizalama ile aynı)
     m = e.merge(g, on=["hazne", "anahtar"], how="inner", validate="many_to_one")
     satir = []

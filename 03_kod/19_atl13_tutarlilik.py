@@ -47,6 +47,8 @@ def main():
     e = pd.DataFrame([dict(r, hazne=hz) for hz, rs in json.loads(ATL13.read_text())["eslesme"].items() for r in rs])
     e["ic_tutarsiz"], e["komsu_medyan_m"] = ic_tutarsiz(e)
     e["anahtar"] = e["swot_zaman"].str[:19]
+    _es = pd.read_csv(SONUC / "tisrin_zaman_esleme.csv").set_index("diger_zaman")["tutulan_zaman"]  # Tişrin birleşik kayıt
+    e["anahtar"] = e["anahtar"].map(_es).fillna(e["anahtar"])
     s = pd.read_csv(SONUC / "suzgec_gozlem.csv")
     s["anahtar"] = s["time_str"].str[:19]
     s["zincir"] = np.where(s["crid"] == "PGD0", "PGD", "PID")
